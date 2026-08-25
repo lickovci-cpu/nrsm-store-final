@@ -1,682 +1,683 @@
 {
-  "rule": "NŘŠM Product Graphics & Tag Rule",
+  "rule": "NŘŠM Product Graphics & Tag Rule — phase 2 visual gate",
   "summary": {
-    "PONECHAT": 34,
-    "PŘEPRACOVAT": 26,
+    "PONECHAT": 15,
+    "PŘEPRACOVAT": 45,
     "VYŘADIT": 36
   },
+  "visualReviewLimitations": "Raster mockups were available as WebP assets, but no image renderer/editor was available in this environment. Decisions are therefore conservative: only products with explicit graphic evidence in their source descriptions stay active; no raster mockup is represented as redesigned without new artwork.",
   "products": [
     {
       "id": 1,
       "name": "NŘŠM TAG TEE",
       "collection": "NŘŠM CORE",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 2,
       "name": "PO SVÝM TEE",
       "collection": "NŘŠM CORE",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 3,
       "name": "BEZ ŘEČÍ HOODIE",
       "collection": "NŘŠM CORE",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 4,
       "name": "NEŘEŠ TO TEE",
       "collection": "NŘŠM CORE",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 5,
       "name": "NECH TO BEJT LONGSLEEVE",
       "collection": "NŘŠM CORE",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 6,
       "name": "MIMO SYSTÉM HOODIE",
       "collection": "NŘŠM CORE",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 7,
       "name": "NENÍ CO ŘEŠIT TEE",
       "collection": "NŘŠM CORE",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 8,
       "name": "ŽÁDNÝ PRAVIDLA TEE",
       "collection": "NŘŠM CORE",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 9,
       "name": "174 BPM / FULL VOLUME TEE",
       "collection": "174 UNIT",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 10,
       "name": "LOW END ONLY TEE",
       "collection": "174 UNIT",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 11,
       "name": "BASS FIRST TEE",
       "collection": "174 UNIT",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 12,
       "name": "NOISE UNIT HOODIE",
       "collection": "174 UNIT",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 13,
       "name": "FULL VOLUME TEE",
       "collection": "174 UNIT",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 14,
       "name": "BREAK THE SYSTEM LONGSLEEVE",
       "collection": "174 UNIT",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 15,
       "name": "BASS ADDICT TEE",
       "collection": "174 UNIT",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 16,
       "name": "DROP INCOMING HOODIE",
       "collection": "174 UNIT",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 17,
       "name": "ONE SOUND ONE VIBE TEE",
       "collection": "SOUND SYSTEM",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 18,
       "name": "FREE PARTY UNIT TEE",
       "collection": "SOUND SYSTEM",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 19,
       "name": "RUDE SOUND LONGSLEEVE",
       "collection": "SOUND SYSTEM",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 20,
       "name": "DIGITAL DUB HOODIE",
       "collection": "SOUND SYSTEM",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 21,
       "name": "SPEAKER KILLER TEE",
       "collection": "SOUND SYSTEM",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 22,
       "name": "BASSLINE SOLDIER TEE",
       "collection": "SOUND SYSTEM",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 23,
       "name": "JUNGLE PRESSURE HOODIE",
       "collection": "SOUND SYSTEM",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 24,
       "name": "RAGGA RIOT TEE",
       "collection": "SOUND SYSTEM",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 25,
       "name": "NO SIGNAL TEE",
       "collection": "MIMO DOSAH",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 26,
       "name": "ZERO SLEEP TEE",
       "collection": "MIMO DOSAH",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 27,
       "name": "NIGHT SHIFT LONGSLEEVE",
       "collection": "MIMO DOSAH",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 28,
       "name": "OFF GRID HOODIE",
       "collection": "MIMO DOSAH",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 29,
       "name": "DO NOT DISTURB TEE",
       "collection": "MIMO DOSAH",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 30,
       "name": "LOST CONNECTION TEE",
       "collection": "MIMO DOSAH",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 31,
       "name": "NO SERVICE TEE",
       "collection": "MIMO DOSAH",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 32,
       "name": "RAVE TILL DAWN HOODIE",
       "collection": "MIMO DOSAH",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 33,
       "name": "NŘŠM WOMEN CROP",
       "collection": "NŘŠM WOMEN",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 34,
       "name": "BEZ ŘEČÍ WOMEN CROP",
       "collection": "NŘŠM WOMEN",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 35,
       "name": "MIMO DOSAH BABY TEE",
       "collection": "NŘŠM WOMEN",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 36,
       "name": "174 BPM WOMEN CROP",
       "collection": "NŘŠM WOMEN",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 37,
       "name": "SOUND SYSTEM WOMEN TEE",
       "collection": "NŘŠM WOMEN",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 38,
       "name": "PO SVÝM WOMEN HOODIE",
       "collection": "NŘŠM WOMEN",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 39,
       "name": "NŘŠM MINI KIDS TEE",
       "collection": "NŘŠM FAMILY",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 40,
       "name": "MINI RAVER KIDS TEE",
       "collection": "NŘŠM FAMILY",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 41,
       "name": "HARDLINE TEE",
       "collection": "NŘŠM HARDLINE",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 42,
       "name": "BEZ FILTRU TEE",
       "collection": "NŘŠM HARDLINE",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 43,
       "name": "JBMNT TEE",
       "collection": "NŘŠM HARDLINE",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 44,
       "name": "MÁM V PÍČI SIGNÁL TEE",
       "collection": "NŘŠM HARDLINE",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 45,
       "name": "NEŘEŠ PIČOVINY TEE",
       "collection": "NŘŠM HARDLINE",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 46,
       "name": "TVRDÝ BASY / TVRDÝ ŘEČI HOODIE",
       "collection": "NŘŠM HARDLINE",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 47,
       "name": "NO MERCY LONGSLEEVE",
       "collection": "NŘŠM HARDLINE",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 48,
       "name": "RAVE OR DIE HOODIE",
       "collection": "NŘŠM HARDLINE",
-      "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "decision": "PŘEPRACOVAT",
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 49,
       "name": "WANTED TEE",
       "collection": "NŘŠM TAGS",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 50,
       "name": "WEMONE TEE",
       "collection": "NŘŠM TAGS",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 51,
       "name": "SWAG TEE",
       "collection": "NŘŠM TAGS",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 52,
       "name": "FUCK SYSTÉM TEE",
       "collection": "NŘŠM TAGS",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 53,
       "name": "NO CAP TEE",
       "collection": "NŘŠM TAGS",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 54,
       "name": "RAW MODE TEE",
       "collection": "NŘŠM TAGS",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 55,
       "name": "NŘŠM CAP",
       "collection": "DOPLŇKY",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 56,
       "name": "NŘŠM TOTE BAG",
       "collection": "DOPLŇKY",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 57,
       "name": "NŘŠM STICKER PACK",
       "collection": "DOPLŇKY",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 58,
       "name": "NŘŠM WRISTBAND",
       "collection": "DOPLŇKY",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 59,
       "name": "174 BPM WRISTBAND",
       "collection": "DOPLŇKY",
       "decision": "PŘEPRACOVAT",
-      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+      "reason": "Přepracovat: motiv má použitelný základ, ale dostupný mockup/metadata nedokládají dostatečně vlastní handstyle, symbol, ilustraci ani realistickou integraci potisku."
     },
     {
       "id": 60,
       "name": "NŘŠM BEANIE",
       "collection": "DOPLŇKY",
       "decision": "PONECHAT",
-      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+      "reason": "Aktivní: metadata uvádějí explicitní handstyle, tag, technický detail, speaker-stack motiv nebo hotový doplněk; produkt zůstává v úzkém dropu."
     },
     {
       "id": 61,
       "name": "CORE POSTER A3",
       "collection": "NŘŠM CORE",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 62,
       "name": "174 UNIT POSTER A3",
       "collection": "174 UNIT",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 63,
       "name": "SOUND SYSTEM POSTER A3",
       "collection": "SOUND SYSTEM",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 64,
       "name": "HARDLINE POSTER A3",
       "collection": "NŘŠM HARDLINE",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 65,
       "name": "CORE STARTER PACK",
       "collection": "NŘŠM CORE",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 66,
       "name": "174 BASS PACK",
       "collection": "174 UNIT",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 67,
       "name": "SOUND SYSTEM PACK",
       "collection": "SOUND SYSTEM",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 68,
       "name": "HARDLINE PACK",
       "collection": "NŘŠM HARDLINE",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 69,
       "name": "SYSTEM OVERLOAD TEE",
       "collection": "174 UNIT",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 70,
       "name": "JUNGLE WARRIOR TEE",
       "collection": "SOUND SYSTEM",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 71,
       "name": "RAVERS DON'T SLEEP HOODIE",
       "collection": "MIMO DOSAH",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 72,
       "name": "UNDERGROUND CULTURE HOODIE",
       "collection": "NŘŠM HARDLINE",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 73,
       "name": "DNB FOREVER HOODIE",
       "collection": "174 UNIT",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 74,
       "name": "BREAK THE RULES LONGSLEEVE",
       "collection": "NŘŠM HARDLINE",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 75,
       "name": "SUB FREQUENCY TEE",
       "collection": "174 UNIT",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 76,
       "name": "WAREHOUSE MODE TEE",
       "collection": "NŘŠM HARDLINE",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 77,
       "name": "174 AFTERDARK HOODIE",
       "collection": "174 UNIT",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 78,
       "name": "NO SLEEP UNIT TEE",
       "collection": "MIMO DOSAH",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 79,
       "name": "BASS IS THE ANSWER TEE",
       "collection": "174 UNIT",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 80,
       "name": "SOUND PRESSURE HOODIE",
       "collection": "SOUND SYSTEM",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 81,
       "name": "FREEPARTY NEVER DIES TEE",
       "collection": "SOUND SYSTEM",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 82,
       "name": "OFFLINE GENERATION TEE",
       "collection": "MIMO DOSAH",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 83,
       "name": "LOST IN BASS LONGSLEEVE",
       "collection": "MIMO DOSAH",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 84,
       "name": "RAVE UNIT 01 TEE",
       "collection": "NŘŠM CORE",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 85,
       "name": "SUBWOOFER CULT TEE",
       "collection": "SOUND SYSTEM",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 86,
       "name": "NIGHT FREQUENCY HOODIE",
       "collection": "MIMO DOSAH",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 87,
       "name": "SYSTEM FAILURE TEE",
       "collection": "NŘŠM HARDLINE",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 88,
       "name": "STREET NOISE TEE",
       "collection": "NŘŠM TAGS",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 89,
       "name": "NEON VIBES CROP",
       "collection": "NŘŠM WOMEN",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 90,
       "name": "DNB GIRL OVERSIZED TEE",
       "collection": "NŘŠM WOMEN",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 91,
       "name": "RAVE ANGEL LONGSLEEVE",
       "collection": "NŘŠM WOMEN",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 92,
       "name": "AFTER HOURS BABY TEE",
       "collection": "NŘŠM WOMEN",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 93,
       "name": "BASS HEART CROP",
       "collection": "NŘŠM WOMEN",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 94,
       "name": "NIGHT CREW WOMEN HOODIE",
       "collection": "NŘŠM WOMEN",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 95,
       "name": "JUNGLE GIRL TEE",
       "collection": "NŘŠM WOMEN",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     },
     {
       "id": 96,
       "name": "HARDLINE WOMEN CROP",
       "collection": "NŘŠM WOMEN",
       "decision": "VYŘADIT",
-      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+      "reason": "Vyřadit: produkt zůstává mimo aktivní drop, dokud nevznikne nový grafický směr a nový ověřitelný mockup."
     }
   ]
 }
