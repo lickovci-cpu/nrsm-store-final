@@ -1,0 +1,682 @@
+{
+  "rule": "NŘŠM Product Graphics & Tag Rule",
+  "summary": {
+    "PONECHAT": 34,
+    "PŘEPRACOVAT": 26,
+    "VYŘADIT": 36
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "NŘŠM TAG TEE",
+      "collection": "NŘŠM CORE",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 2,
+      "name": "PO SVÝM TEE",
+      "collection": "NŘŠM CORE",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 3,
+      "name": "BEZ ŘEČÍ HOODIE",
+      "collection": "NŘŠM CORE",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 4,
+      "name": "NEŘEŠ TO TEE",
+      "collection": "NŘŠM CORE",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 5,
+      "name": "NECH TO BEJT LONGSLEEVE",
+      "collection": "NŘŠM CORE",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 6,
+      "name": "MIMO SYSTÉM HOODIE",
+      "collection": "NŘŠM CORE",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 7,
+      "name": "NENÍ CO ŘEŠIT TEE",
+      "collection": "NŘŠM CORE",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 8,
+      "name": "ŽÁDNÝ PRAVIDLA TEE",
+      "collection": "NŘŠM CORE",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 9,
+      "name": "174 BPM / FULL VOLUME TEE",
+      "collection": "174 UNIT",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 10,
+      "name": "LOW END ONLY TEE",
+      "collection": "174 UNIT",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 11,
+      "name": "BASS FIRST TEE",
+      "collection": "174 UNIT",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 12,
+      "name": "NOISE UNIT HOODIE",
+      "collection": "174 UNIT",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 13,
+      "name": "FULL VOLUME TEE",
+      "collection": "174 UNIT",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 14,
+      "name": "BREAK THE SYSTEM LONGSLEEVE",
+      "collection": "174 UNIT",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 15,
+      "name": "BASS ADDICT TEE",
+      "collection": "174 UNIT",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 16,
+      "name": "DROP INCOMING HOODIE",
+      "collection": "174 UNIT",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 17,
+      "name": "ONE SOUND ONE VIBE TEE",
+      "collection": "SOUND SYSTEM",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 18,
+      "name": "FREE PARTY UNIT TEE",
+      "collection": "SOUND SYSTEM",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 19,
+      "name": "RUDE SOUND LONGSLEEVE",
+      "collection": "SOUND SYSTEM",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 20,
+      "name": "DIGITAL DUB HOODIE",
+      "collection": "SOUND SYSTEM",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 21,
+      "name": "SPEAKER KILLER TEE",
+      "collection": "SOUND SYSTEM",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 22,
+      "name": "BASSLINE SOLDIER TEE",
+      "collection": "SOUND SYSTEM",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 23,
+      "name": "JUNGLE PRESSURE HOODIE",
+      "collection": "SOUND SYSTEM",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 24,
+      "name": "RAGGA RIOT TEE",
+      "collection": "SOUND SYSTEM",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 25,
+      "name": "NO SIGNAL TEE",
+      "collection": "MIMO DOSAH",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 26,
+      "name": "ZERO SLEEP TEE",
+      "collection": "MIMO DOSAH",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 27,
+      "name": "NIGHT SHIFT LONGSLEEVE",
+      "collection": "MIMO DOSAH",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 28,
+      "name": "OFF GRID HOODIE",
+      "collection": "MIMO DOSAH",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 29,
+      "name": "DO NOT DISTURB TEE",
+      "collection": "MIMO DOSAH",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 30,
+      "name": "LOST CONNECTION TEE",
+      "collection": "MIMO DOSAH",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 31,
+      "name": "NO SERVICE TEE",
+      "collection": "MIMO DOSAH",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 32,
+      "name": "RAVE TILL DAWN HOODIE",
+      "collection": "MIMO DOSAH",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 33,
+      "name": "NŘŠM WOMEN CROP",
+      "collection": "NŘŠM WOMEN",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 34,
+      "name": "BEZ ŘEČÍ WOMEN CROP",
+      "collection": "NŘŠM WOMEN",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 35,
+      "name": "MIMO DOSAH BABY TEE",
+      "collection": "NŘŠM WOMEN",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 36,
+      "name": "174 BPM WOMEN CROP",
+      "collection": "NŘŠM WOMEN",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 37,
+      "name": "SOUND SYSTEM WOMEN TEE",
+      "collection": "NŘŠM WOMEN",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 38,
+      "name": "PO SVÝM WOMEN HOODIE",
+      "collection": "NŘŠM WOMEN",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 39,
+      "name": "NŘŠM MINI KIDS TEE",
+      "collection": "NŘŠM FAMILY",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 40,
+      "name": "MINI RAVER KIDS TEE",
+      "collection": "NŘŠM FAMILY",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 41,
+      "name": "HARDLINE TEE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 42,
+      "name": "BEZ FILTRU TEE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 43,
+      "name": "JBMNT TEE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 44,
+      "name": "MÁM V PÍČI SIGNÁL TEE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 45,
+      "name": "NEŘEŠ PIČOVINY TEE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 46,
+      "name": "TVRDÝ BASY / TVRDÝ ŘEČI HOODIE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 47,
+      "name": "NO MERCY LONGSLEEVE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 48,
+      "name": "RAVE OR DIE HOODIE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 49,
+      "name": "WANTED TEE",
+      "collection": "NŘŠM TAGS",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 50,
+      "name": "WEMONE TEE",
+      "collection": "NŘŠM TAGS",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 51,
+      "name": "SWAG TEE",
+      "collection": "NŘŠM TAGS",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 52,
+      "name": "FUCK SYSTÉM TEE",
+      "collection": "NŘŠM TAGS",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 53,
+      "name": "NO CAP TEE",
+      "collection": "NŘŠM TAGS",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 54,
+      "name": "RAW MODE TEE",
+      "collection": "NŘŠM TAGS",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 55,
+      "name": "NŘŠM CAP",
+      "collection": "DOPLŇKY",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 56,
+      "name": "NŘŠM TOTE BAG",
+      "collection": "DOPLŇKY",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 57,
+      "name": "NŘŠM STICKER PACK",
+      "collection": "DOPLŇKY",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 58,
+      "name": "NŘŠM WRISTBAND",
+      "collection": "DOPLŇKY",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 59,
+      "name": "174 BPM WRISTBAND",
+      "collection": "DOPLŇKY",
+      "decision": "PŘEPRACOVAT",
+      "reason": "Námět zůstává použitelný, ale před dalším zveřejněním potřebuje vlastní handstyle/tag, symbol nebo ilustraci."
+    },
+    {
+      "id": 60,
+      "name": "NŘŠM BEANIE",
+      "collection": "DOPLŇKY",
+      "decision": "PONECHAT",
+      "reason": "Má explicitní tagový, ruční nebo subkulturní směr; zůstává aktivní po kontrole reálného potisku."
+    },
+    {
+      "id": 61,
+      "name": "CORE POSTER A3",
+      "collection": "NŘŠM CORE",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 62,
+      "name": "174 UNIT POSTER A3",
+      "collection": "174 UNIT",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 63,
+      "name": "SOUND SYSTEM POSTER A3",
+      "collection": "SOUND SYSTEM",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 64,
+      "name": "HARDLINE POSTER A3",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 65,
+      "name": "CORE STARTER PACK",
+      "collection": "NŘŠM CORE",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 66,
+      "name": "174 BASS PACK",
+      "collection": "174 UNIT",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 67,
+      "name": "SOUND SYSTEM PACK",
+      "collection": "SOUND SYSTEM",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 68,
+      "name": "HARDLINE PACK",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 69,
+      "name": "SYSTEM OVERLOAD TEE",
+      "collection": "174 UNIT",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 70,
+      "name": "JUNGLE WARRIOR TEE",
+      "collection": "SOUND SYSTEM",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 71,
+      "name": "RAVERS DON'T SLEEP HOODIE",
+      "collection": "MIMO DOSAH",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 72,
+      "name": "UNDERGROUND CULTURE HOODIE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 73,
+      "name": "DNB FOREVER HOODIE",
+      "collection": "174 UNIT",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 74,
+      "name": "BREAK THE RULES LONGSLEEVE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 75,
+      "name": "SUB FREQUENCY TEE",
+      "collection": "174 UNIT",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 76,
+      "name": "WAREHOUSE MODE TEE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 77,
+      "name": "174 AFTERDARK HOODIE",
+      "collection": "174 UNIT",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 78,
+      "name": "NO SLEEP UNIT TEE",
+      "collection": "MIMO DOSAH",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 79,
+      "name": "BASS IS THE ANSWER TEE",
+      "collection": "174 UNIT",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 80,
+      "name": "SOUND PRESSURE HOODIE",
+      "collection": "SOUND SYSTEM",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 81,
+      "name": "FREEPARTY NEVER DIES TEE",
+      "collection": "SOUND SYSTEM",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 82,
+      "name": "OFFLINE GENERATION TEE",
+      "collection": "MIMO DOSAH",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 83,
+      "name": "LOST IN BASS LONGSLEEVE",
+      "collection": "MIMO DOSAH",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 84,
+      "name": "RAVE UNIT 01 TEE",
+      "collection": "NŘŠM CORE",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 85,
+      "name": "SUBWOOFER CULT TEE",
+      "collection": "SOUND SYSTEM",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 86,
+      "name": "NIGHT FREQUENCY HOODIE",
+      "collection": "MIMO DOSAH",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 87,
+      "name": "SYSTEM FAILURE TEE",
+      "collection": "NŘŠM HARDLINE",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 88,
+      "name": "STREET NOISE TEE",
+      "collection": "NŘŠM TAGS",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 89,
+      "name": "NEON VIBES CROP",
+      "collection": "NŘŠM WOMEN",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 90,
+      "name": "DNB GIRL OVERSIZED TEE",
+      "collection": "NŘŠM WOMEN",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 91,
+      "name": "RAVE ANGEL LONGSLEEVE",
+      "collection": "NŘŠM WOMEN",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 92,
+      "name": "AFTER HOURS BABY TEE",
+      "collection": "NŘŠM WOMEN",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 93,
+      "name": "BASS HEART CROP",
+      "collection": "NŘŠM WOMEN",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 94,
+      "name": "NIGHT CREW WOMEN HOODIE",
+      "collection": "NŘŠM WOMEN",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 95,
+      "name": "JUNGLE GIRL TEE",
+      "collection": "NŘŠM WOMEN",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    },
+    {
+      "id": 96,
+      "name": "HARDLINE WOMEN CROP",
+      "collection": "NŘŠM WOMEN",
+      "decision": "VYŘADIT",
+      "reason": "Současná série nemá dostatečně prokázaný grafický charakter pro aktivní NŘŠM drop; nevracet bez nového art direction."
+    }
+  ]
+}
